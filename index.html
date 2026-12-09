@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mark Chen – Portfolio</title>
-<meta name="description" content="Projects and work by Mark Chen.">
+<title>Portfolio</title>
+<meta name="description" content="Projects and work.">
 <style>
   :root {
     --bg: #fbfbfd; --tile: #f5f5f7; --ink: #1d1d1f; --muted: #6e6e73;
@@ -15,9 +15,8 @@
   html { scroll-behavior: smooth; scroll-padding-top: 52px; }
   body { font-family: var(--font); background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; line-height: 1.4; }
   a { color: inherit; text-decoration: none; }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+  a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
 
-  /* Global nav */
   nav { position: sticky; top: 0; z-index: 10; height: 48px; background: rgba(251,251,253,.8);
         backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
         border-bottom: 1px solid rgba(0,0,0,.08); }
@@ -27,10 +26,9 @@
   nav ul a { color: rgba(29,29,31,.8); transition: color .2s; }
   nav ul a:hover { color: #000; }
 
-  /* Hero */
-  .hero { text-align: center; padding: 88px 22px 72px; background: var(--bg); }
+  .hero { text-align: center; padding: 88px 22px 72px; }
   .hero h1 { font-size: clamp(44px, 8vw, 80px); line-height: 1.05; font-weight: 700; letter-spacing: -.015em; }
-  .hero p { font-size: clamp(21px, 3vw, 28px); font-weight: 400; color: var(--muted); margin-top: 14px; }
+  .hero p { font-size: clamp(21px, 3vw, 28px); color: var(--muted); margin-top: 14px; }
   .links { margin-top: 22px; display: flex; gap: 28px; justify-content: center; flex-wrap: wrap; }
   .link { color: var(--blue); font-size: 19px; }
   .link:hover { text-decoration: underline; }
@@ -38,32 +36,27 @@
   .btn { display: inline-block; background: var(--blue); color: #fff; padding: 11px 22px; border-radius: 980px; font-size: 17px; }
   .btn:hover { background: #0077ed; }
 
-  /* Project tiles */
   main { display: grid; gap: 12px; padding: 0 12px 12px; }
   .tile { border-radius: 28px; background: var(--tile); text-align: center; padding: 56px 22px 0; overflow: hidden; min-height: 620px; display: flex; flex-direction: column; align-items: center; }
   .tile.dark { background: var(--dark); color: var(--dark-ink); }
   .tile h2 { font-size: clamp(34px, 5.5vw, 56px); line-height: 1.07; font-weight: 600; letter-spacing: -.01em; }
-  .tile .tagline { font-size: clamp(19px, 2.6vw, 28px); line-height: 1.2; margin-top: 8px; color: var(--ink); max-width: 640px; }
-  .tile.dark .tagline { color: var(--dark-ink); }
+  .tile .tagline { font-size: clamp(19px, 2.6vw, 28px); line-height: 1.2; margin-top: 8px; max-width: 640px; }
   .tile .tags { margin-top: 10px; font-size: 14px; color: var(--muted); }
   .tile.dark .tags { color: var(--dark-muted); }
   .tile.dark .link { color: var(--blue-dark); }
   .tile .links { margin-top: 18px; }
-  .visual { margin-top: auto; width: min(760px, 100%); aspect-ratio: 16 / 9; border-radius: 18px 18px 0 0; padding-top: 14px;
-            background: var(--g); box-shadow: 0 -8px 40px rgba(0,0,0,.15); display: flex; align-items: center; justify-content: center;
-            color: rgba(255,255,255,.92); font-size: clamp(28px, 6vw, 56px); font-weight: 700; letter-spacing: -.02em; margin-top: 44px; }
-  .visual img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
-  @media (min-width: 900px) {
-    main.two { grid-template-columns: 1fr 1fr; }
-    .tile.small { min-height: 560px; }
-  }
+  .visual { margin-top: auto; width: min(760px, 100%); aspect-ratio: 16 / 9; border-radius: 18px 18px 0 0;
+            box-shadow: 0 -8px 40px rgba(0,0,0,.15); overflow: hidden; background: #888; }
+  .visual img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .tile .links + .visual { margin-top: 44px; }
 
-  /* About / contact */
   section.plain { max-width: 780px; margin: 0 auto; padding: 96px 22px; text-align: center; }
   section.plain h2 { font-size: clamp(32px, 5vw, 48px); font-weight: 600; letter-spacing: -.01em; }
   section.plain p { font-size: clamp(19px, 2.4vw, 24px); color: var(--muted); margin-top: 18px; line-height: 1.35; }
+  .error { max-width: 640px; margin: 40px auto; padding: 0 22px; text-align: center; color: var(--muted); font-size: 17px; }
   footer { background: var(--tile); color: var(--muted); font-size: 12px; padding: 20px 22px; text-align: center; border-top: 1px solid rgba(0,0,0,.08); }
 
+  @media (min-width: 900px) { main.two { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 640px) { nav ul { gap: 16px; } .tile { min-height: 520px; border-radius: 20px; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 </style>
@@ -72,7 +65,7 @@
 
 <nav aria-label="Primary">
   <div class="inner">
-    <a class="brand" href="#top">Mark Chen</a>
+    <a class="brand" href="#top" id="nav-name">Portfolio</a>
     <ul>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#about">About</a></li>
@@ -82,11 +75,11 @@
 </nav>
 
 <header class="hero" id="top">
-  <h1>Mark Chen</h1>
-  <p>Things I’ve built.</p>
+  <h1 id="hero-name"></h1>
+  <p id="hero-tagline"></p>
   <div class="links">
     <a class="link" href="#projects">See my projects</a>
-    <a class="link" href="https://github.com/YOUR-USERNAME" id="gh-hero">GitHub</a>
+    <a class="link" href="#" id="hero-github" hidden>GitHub</a>
   </div>
 </header>
 
@@ -94,56 +87,70 @@
 
 <section class="plain" id="about">
   <h2>About</h2>
-  <p>Write two or three sentences about yourself here: what you do, what you care about, and what you’re working on now.</p>
+  <p id="about-text"></p>
 </section>
 
 <section class="plain" id="contact" style="padding-top:0">
   <h2>Get in touch</h2>
   <p>Have a project in mind? Send me a note.</p>
-  <div class="links"><a class="btn" href="mailto:you@example.com">Email me</a></div>
+  <div class="links"><a class="btn" href="#" id="email-btn">Email me</a></div>
 </section>
 
-<footer>© <span id="year"></span> Mark Chen. Built with plain HTML and CSS.</footer>
+<footer>© <span id="year"></span> <span id="footer-name"></span></footer>
 
 <script>
-/* ============ EDIT YOUR PROJECTS HERE ============
-   title:   project name
-   tagline: one short sentence
-   tags:    tech used (shown under the tagline)
-   demo:    link to the live project (leave "" to hide)
-   repo:    link to the GitHub repo (leave "" to hide)
-   image:   path to a screenshot, e.g. "images/app.png" (leave "" to use the gradient)
-   dark:    true for a black tile, false for a light tile
-   ================================================== */
-const PROJECTS = [
-  { title: "Project One",   tagline: "A short sentence about what it does and why it matters.", tags: "JavaScript · React · Node.js", demo: "", repo: "https://github.com/YOUR-USERNAME/project-one",   image: "", dark: true,  g: "linear-gradient(135deg,#2b5876,#4e4376)" },
-  { title: "Project Two",   tagline: "Another one-line summary. Keep it simple and specific.",  tags: "Python · Flask",               demo: "", repo: "https://github.com/YOUR-USERNAME/project-two",   image: "", dark: false, g: "linear-gradient(135deg,#ff9966,#ff5e62)" },
-  { title: "Project Three", tagline: "What you built, in plain words.",                          tags: "C++ · OpenGL",                 demo: "", repo: "https://github.com/YOUR-USERNAME/project-three", image: "", dark: false, g: "linear-gradient(135deg,#11998e,#38ef7d)" },
-  { title: "Project Four",  tagline: "Something you’re proud of, summed up in a line.",         tags: "TypeScript · Next.js",         demo: "", repo: "https://github.com/YOUR-USERNAME/project-four",  image: "", dark: true,  g: "linear-gradient(135deg,#7f00ff,#e100ff)" }
-];
+/* Everything you edit lives in the "content" folder. See content/README.txt */
+const CONTENT = "content/";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const $ = id => document.getElementById(id);
 
-const GITHUB_USERNAME = "YOUR-USERNAME"; // used for the hero GitHub link
+async function getJSON(path) {
+  const res = await fetch(path, { cache: "no-cache" });
+  if (!res.ok) throw new Error(path + " (" + res.status + ")");
+  return res.json();
+}
 
-/* ---------- rendering (no need to edit below) ---------- */
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
-const main = document.getElementById("projects");
-
-main.innerHTML = PROJECTS.map(p => `
+function renderTile(p, slug) {
+  const dir = CONTENT + "projects/" + slug + "/";
+  const tags = Array.isArray(p.tags) ? p.tags.join(" · ") : (p.tags || "");
+  return `
   <article class="tile ${p.dark ? "dark" : ""}">
     <h2>${esc(p.title)}</h2>
     <p class="tagline">${esc(p.tagline)}</p>
-    <p class="tags">${esc(p.tags)}</p>
+    ${tags ? `<p class="tags">${esc(tags)}</p>` : ""}
     <div class="links">
       ${p.demo ? `<a class="link" href="${esc(p.demo)}">Live demo</a>` : ""}
       ${p.repo ? `<a class="link" href="${esc(p.repo)}">View on GitHub</a>` : ""}
     </div>
-    <div class="visual" style="--g:${p.g || "linear-gradient(135deg,#444,#888)"}">
-      ${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.title)} screenshot">` : esc(p.title)}
-    </div>
-  </article>`).join("");
+    ${p.image ? `<div class="visual"><img src="${esc(dir + p.image)}" alt="${esc(p.title)} screenshot" loading="lazy"></div>` : ""}
+  </article>`;
+}
 
-document.getElementById("gh-hero").href = "https://github.com/" + GITHUB_USERNAME;
-document.getElementById("year").textContent = new Date().getFullYear();
+(async function init() {
+  try {
+    const site = await getJSON(CONTENT + "site.json");
+
+    document.title = site.name + " – Portfolio";
+    $("nav-name").textContent = site.name;
+    $("hero-name").textContent = site.name;
+    $("hero-tagline").textContent = site.tagline || "";
+    $("about-text").textContent = site.about || "";
+    $("footer-name").textContent = site.name;
+    $("year").textContent = new Date().getFullYear();
+    if (site.github) { $("hero-github").href = site.github; $("hero-github").hidden = false; }
+    $("email-btn").href = "mailto:" + (site.email || "");
+
+    const list = site.projects || [];
+    const projects = await Promise.all(list.map(async slug => {
+      try { return renderTile(await getJSON(CONTENT + "projects/" + slug + "/project.json"), slug); }
+      catch (e) { console.warn("Could not load project:", slug, e); return ""; }
+    }));
+    $("projects").innerHTML = projects.join("");
+  } catch (e) {
+    console.error(e);
+    $("projects").innerHTML = `<p class="error">Couldn’t load the content folder. If you opened this file by double-clicking it, publish it on GitHub Pages or run a local server instead (see content/README.txt). Details: ${esc(e.message)}</p>`;
+  }
+})();
 </script>
 </body>
 </html>
