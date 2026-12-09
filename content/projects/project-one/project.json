@@ -1,9 +1,0 @@
-{
-  "title": "Project One",
-  "tagline": "A short sentence about what it does and why it matters.",
-  "tags": ["JavaScript", "React", "Node.js"],
-  "demo": "",
-  "repo": "https://github.com/YOUR-USERNAME/project-one",
-  "image": "cover.svg",
-  "dark": true
-}
