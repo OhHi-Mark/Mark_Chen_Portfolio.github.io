@@ -1,0 +1,16 @@
+{
+  "title": "Project Two",
+  "tagline": "Another one-line summary. Keep it simple and specific.",
+  "tags": [
+    "Python",
+    "Flask"
+  ],
+  "demo": "",
+  "repo": "https://github.com/YOUR-USERNAME/project-two",
+  "image": "cover.svg",
+  "description": [
+    "Write a few sentences about this project: the problem it solves, how you built it, and what you learned.",
+    "Add a second paragraph if you need one. Each item in this list becomes its own paragraph."
+  ],
+  "gallery": []
+}
