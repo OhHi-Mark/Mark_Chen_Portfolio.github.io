@@ -1,0 +1,16 @@
+{
+  "name": "Mark Chen",
+  "tagline": "Things I’ve built.",
+  "projectsHeading": "Explore the projects.",
+  "github": "https://github.com/YOUR-USERNAME",
+  "email": "you@example.com",
+  "phone": "+1 (555) 000-0000",
+  "linkedin": "https://www.linkedin.com/in/YOUR-USERNAME",
+  "about": "Write two or three sentences about yourself here: what you do, what you care about, and what you’re working on now.",
+  "projects": [
+    "project-one",
+    "project-two",
+    "project-three",
+    "project-four"
+  ]
+}
