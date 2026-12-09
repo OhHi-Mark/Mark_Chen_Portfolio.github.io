@@ -1,0 +1,9 @@
+{
+  "title": "Project Four",
+  "tagline": "Something you’re proud of, summed up in a line.",
+  "tags": ["TypeScript", "Next.js"],
+  "demo": "",
+  "repo": "https://github.com/YOUR-USERNAME/project-four",
+  "image": "cover.svg",
+  "dark": true
+}

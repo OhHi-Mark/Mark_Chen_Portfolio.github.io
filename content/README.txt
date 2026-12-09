@@ -1,0 +1,32 @@
+HOW TO EDIT YOUR PORTFOLIO
+==========================
+You never need to touch index.html. Everything lives in this "content" folder.
+
+1. Your name, tagline, About text, email and GitHub link
+   -> edit content/site.json
+
+2. Edit a project
+   -> open content/projects/<project-name>/project.json
+      title    : project name
+      tagline  : one short sentence
+      tags     : list of technologies, e.g. ["Python", "Flask"]
+      demo     : link to the live project ("" hides the link)
+      repo     : link to the GitHub repo ("" hides the link)
+      image    : file name of the picture in the SAME folder (e.g. "cover.png")
+      dark     : true = black tile, false = light tile
+   -> to change the picture, drop a new image into that folder and
+      put its file name in "image". (16:9 landscape works best.)
+
+3. Add a project
+   -> copy any folder inside content/projects/, rename it (no spaces),
+      edit its project.json and swap the picture,
+      then add the folder name to the "projects" list in content/site.json.
+      The order in that list is the order on the page.
+
+4. Remove a project
+   -> delete its name from the "projects" list in site.json (and the folder).
+
+Tip: JSON is picky. Keep the quotes and commas, and no comma after the last item.
+Note: the page loads these files with fetch(), so it works on GitHub Pages
+but not when you double-click index.html. To preview locally, run
+"python3 -m http.server" in this folder and open http://localhost:8000

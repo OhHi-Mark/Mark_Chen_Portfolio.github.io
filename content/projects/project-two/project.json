@@ -1,0 +1,9 @@
+{
+  "title": "Project Two",
+  "tagline": "Another one-line summary. Keep it simple and specific.",
+  "tags": ["Python", "Flask"],
+  "demo": "",
+  "repo": "https://github.com/YOUR-USERNAME/project-two",
+  "image": "cover.svg",
+  "dark": false
+}

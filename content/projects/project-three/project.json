@@ -1,0 +1,9 @@
+{
+  "title": "Project Three",
+  "tagline": "What you built, in plain words.",
+  "tags": ["C++", "OpenGL"],
+  "demo": "",
+  "repo": "https://github.com/YOUR-USERNAME/project-three",
+  "image": "cover.svg",
+  "dark": false
+}
