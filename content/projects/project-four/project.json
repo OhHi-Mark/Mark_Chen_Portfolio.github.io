@@ -1,0 +1,32 @@
+{
+  "title": "Project Four",
+  "tagline": "Something you’re proud of, summed up in a line.",
+  "tags": [
+    "TypeScript",
+    "Next.js"
+  ],
+  "demo": "",
+  "repo": "https://github.com/YOUR-USERNAME/project-four",
+  "image": "cover.jpg",
+  "description": [
+    "Write a few sentences about this project: the problem it solves, how you built it, and what you learned.",
+    "Add a second paragraph if you need one. Each item in this list becomes its own paragraph."
+  ],
+  "blocks": [
+    {
+      "title": "A feature or section",
+      "text": "Describe one part of the project here: what it does, how you built it, or a problem you solved. Two or three sentences works well.",
+      "image": "block-1.png"
+    },
+    {
+      "title": "Another highlight",
+      "text": "Each block is a picture plus a description. They alternate left and right down the page automatically.",
+      "image": "block-2.png"
+    },
+    {
+      "title": "What you learned",
+      "text": "Add as many blocks as you like, or remove ones you don't need.",
+      "image": "block-3.png"
+    }
+  ]
+}
