@@ -60,17 +60,5 @@
       "role": "Add your role and a short line about it.",
       "image": "pratt-whitney.jpg"
     },
-    {
-      "name": "McMaster Solar Car",
-      "dates": "Add dates",
-      "role": "Add your role and a short line about it.",
-      "image": "mcmaster-solar-car.jpg"
-    },
-    {
-      "name": "McMaster Engineering & Management",
-      "dates": "Add dates",
-      "role": "Add your role and a short line about it.",
-      "image": "mcmaster-engineering.jpg"
-    }
   ]
 }
