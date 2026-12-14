@@ -1,0 +1,27 @@
+{
+  "title": "Heads-Up Display",
+  "status": "In progress",
+  "tagline": "A custom HUD for a flight simulator, built from recycled projector optics.",
+  "tags": [
+    "3D Printing",
+    "CAD",
+    "OSLO"
+  ],
+  "demo": "",
+  "repo": "",
+  "image": "cover.jpg",
+  "description": [
+    "Custom HUD system designed for a flight simulator setup. Built with a dual lens collimator recycled from old projectors and a 3D printed housing."
+  ],
+  "blocks": [
+    {
+      "title": "V1 test bench",
+      "text": "First design: a test bench for fine tuning focal lengths, since the lack of lens data made calculations difficult. Basic optical CAD was done as a rough check in OSLO, but a test bench was more than necessary to determine the dimensions of the final system.",
+      "images": [
+        "v1-1.jpg",
+        "v1-2.jpg",
+        "v1-3.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Mark Chen",
+  "tagline": "3rd Year Mechanical Engineering & Management Student",
+  "projectsHeading": "Explore the projects.",
+  "github": "https://github.com/OhHi-Mark?tab=repositories",
+  "linkedin": "https://www.linkedin.com/in/mark-si-chen/",
+  "email": "mark.chensi@outlook.com",
+  "phone": "613-227-1868",
+  "aboutTitle": "Hi, I’m Mark.",
+  "about": [
+    "I’m a mechanical engineering & management student who is passionate about designing and manufacturing in anything automotive. Throughout my career I have worked on a robot arm, a heads-up display, several ROVs, as well as various other projects. I am also the current acting president for the McMaster Solar Car Racing Team.",
+    "My goal as an engineer is to help design the next generation of ROVs in both land and marine based systems."
+  ],
+  "skills": [
+    "SolidWorks",
+    "Autodesk Inventor",
+    "CREO",
+    "Ansys Mechanical",
+    "Composite Design & Mfg.",
+    "SAP ERP",
+    "Enovia",
+    "5S/Kaizen",
+    "Project Management",
+    "Microsoft Office Suite",
+    "Python"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "Chinese"
+  ],
+  "interests": [
+    "🚗 Automotive",
+    "🤖 ROVs",
+    "⛵ Marine",
+    "🔬 Optics"
+  ],
+  "experience": [
+    {
+      "name": "Lockheed Martin",
+      "image": "lockheed-martin.png"
+    },
+    {
+      "name": "Pratt & Whitney",
+      "image": "pratt-whitney.png"
+    },
+    {
+      "name": "McMaster Solar Car",
+      "image": "mcmaster-solar-car.png"
+    },
+    {
+      "name": "McMaster Engineering & Management",
+      "image": "mcmaster-engineering.png"
+    }
+  ],
+  "projects": [
+    "tracked-rov",
+    "mhs-timeline",
+    "raspberry-pi-nas",
+    "room-design-cad",
+    "mcmaster-solar-car",
+    "specialized-pencil-grip",
+    "heads-up-display"
+  ]
+}
