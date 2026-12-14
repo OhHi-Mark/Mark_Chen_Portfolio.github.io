@@ -1,0 +1,23 @@
+{
+  "title": "Room Design CAD",
+  "status": "Complete",
+  "tagline": "A room design for my student house, modeled in SolidWorks.",
+  "tags": [
+    "CAD"
+  ],
+  "demo": "",
+  "repo": "",
+  "image": "cover.jpg",
+  "description": [
+    "Simple room design in SolidWorks for my student house."
+  ],
+  "blocks": [
+    {
+      "images": [
+        "room-1.jpg",
+        "room-2.jpg",
+        "room-3.jpg"
+      ]
+    }
+  ]
+}
