@@ -48,14 +48,14 @@
   "experience": [
     {
       "name": "Lockheed Martin",
-      "dates": "Add dates",
-      "role": "Add your role and a short line about it.",
+      "dates": "Sep 2025 - Aug 2026",
+      "role": "Mechanical Integration Engineer on the CSC ship integration team.",
       "image": "lockheed-martin.jpg"
     },
     {
       "name": "Pratt & Whitney",
-      "dates": "Add dates",
-      "role": "Add your role and a short line about it.",
+      "dates": "Jan 2024 - May 2024",
+      "role": "OPM on the PW800 turbofan engine program.",
       "image": "pratt-whitney.jpg"
     }
     ]
