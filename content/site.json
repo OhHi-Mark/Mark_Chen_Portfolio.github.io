@@ -54,12 +54,12 @@
     }
   ],
   "projects": [
+    "mcmaster-solar-car",
     "tracked-rov",
-    "mhs-timeline",
+    "heads-up-display",
     "raspberry-pi-nas",
     "room-design-cad",
-    "mcmaster-solar-car",
     "specialized-pencil-grip",
-    "heads-up-display"
+    "mhs-timeline"
   ]
 }
