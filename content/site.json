@@ -16,6 +16,7 @@
     "SolidWorks",
     "Autodesk Inventor",
     "CREO",
+    "Siemens NX",
     "Ansys Mechanical",
     "Composite Design & Mfg.",
     "SAP ERP",
@@ -23,7 +24,8 @@
     "5S/Kaizen",
     "Project Management",
     "Microsoft Office Suite",
-    "Python"
+    "Python",
+    "MATLAB"
   ],
   "languages": [
     "English",
@@ -31,19 +33,19 @@
     "Chinese"
   ],
   "interests": [
-    "🚗 Automotive",
-    "🤖 ROVs",
-    "⛵ Marine",
-    "🔬 Optics"
+    "Automotive",
+    "Robotics",
+    "Marine",
+    "Optics"
   ],
   "projects": [
-    "tracked-rov",
-    "mhs-timeline",
-    "raspberry-pi-nas",
-    "room-design-cad",
     "mcmaster-solar-car",
+    "tracked ROV",
+    "raspberry-pi-nas",
+    "heads-up-display",
+    "room-design-cad",
     "specialized-pencil-grip",
-    "heads-up-display"
+    "mhs-timeline"
   ],
   "experience": [
     {
