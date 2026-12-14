@@ -1,16 +1,15 @@
 {
   "name": "Mark Chen",
-  "tagline": "3rd Year Mechanical Engineering & Management Student",
-  "projectsHeading": "Explore the projects.",
-  "experienceHeading": "Experience.",
-  "github": "https://github.com/OhHi-Mark?tab=repositories",
+  "tagline": "4th Year Mechanical Engineering & Management Student",
+  "projectsHeading": "Past & Current Projects.",
+  "experienceHeading": "Past Experience.",
+  "github": "https://github.com/OhHi-Mark",
   "linkedin": "https://www.linkedin.com/in/mark-si-chen/",
   "email": "mark.chensi@outlook.com",
-  "phone": "613-227-1868",
+  "phone": "CA 613-227-1868",
   "aboutTitle": "Hi, I’m Mark.",
   "about": [
-    "I’m a mechanical engineering & management student who is passionate about designing and manufacturing in anything automotive. Throughout my career I have worked on a robot arm, a heads-up display, several ROVs, as well as various other projects. I am also the current acting president for the McMaster Solar Car Racing Team.",
-    "My goal as an engineer is to help design the next generation of ROVs in both land and marine based systems."
+    "I’m a mechanical engineering & management student who is passionate about design and manufacturing in automotive, robotics, and marine related. Throughout my career, I have worked on mechanical integration at Lockheed Martin, as well as a tpm role at Pratt & Whitney. On my spare time, I like dabble in many projects, such as my tracked ROV and Homelab Server. My interest in automotive design also led me to joining the McMaster Solar Car Team, for which i've been a member for 4 years now and is currently the acting project manager!"
   ],
   "skills": [
     "SolidWorks",
